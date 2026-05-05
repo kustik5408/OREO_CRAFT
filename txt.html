@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>OREO_CRAFT</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: url('https://wallpapercave.com/wp/wp2757874.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+      text-align: center;
+    }
+
+    .overlay {
+      background: rgba(0,0,0,0.7);
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    header {
+      font-size: 42px;
+      margin-top: 30px;
+      color: #00ff88;
+      text-shadow: 2px 2px black;
+    }
+
+    .box {
+      margin-top: 50px;
+      padding: 20px;
+      background: rgba(0,0,0,0.6);
+      display: inline-block;
+      border-radius: 12px;
+    }
+
+    .ip {
+      font-size: 22px;
+      margin-top: 10px;
+      color: #ffd700;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .copy {
+      background: #00ff88;
+    }
+
+    .copy:hover {
+      background: #00cc66;
+    }
+
+    .discord {
+      background: #5865F2;
+      color: white;
+    }
+
+    .discord:hover {
+      background: #404EED;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+  <header>
+    ⛏️ OREO_CRAFT Minecraft Sunucusu
+  </header>
+
+  <div class="box">
+    <h2>Sunucuya Hoş Geldin!</h2>
+    <p>En iyi survival & box PvP deneyimi burada!</p>
+
+    <div class="ip">
+      IP: <b>OREO_BOXPVP.aternos.me:11688</b>
+    </div>
+
+    <button class="copy"
+      onclick="navigator.clipboard.writeText('OREO_BOXPVP.aternos.me:11688'); alert('IP kopyalandı!')">
+      IP'yi Kopyala
+    </button>
+
+    <br><br>
+
+    <button class="discord"
+      onclick="window.open('https://discord.gg/EnaCFM2v', '_blank')">
+      Discord’a Katıl
+    </button>
+
+  </div>
+
+</div>
+
+</body>
+</html>
